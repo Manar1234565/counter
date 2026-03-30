@@ -1,0 +1,110 @@
+    <!--Manar Eddib 77617-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Counter</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(135deg,#f5a37d,#7dd3c7,#6a6df5);
+}
+
+.container{
+    text-align:center;
+}
+
+h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+#value{
+    font-size:120px;
+    font-weight:bold;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+button{
+    padding:15px 25px;
+    margin:10px;
+    font-size:16px;
+    font-weight:bold;
+    border-radius:8px;
+    border:2px solid #333;
+    cursor:pointer;
+    background:white;
+    letter-spacing:2px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.decrease{
+    color:red;
+}
+
+.increase{
+    color:green;
+}
+
+.reset{
+    color:#333;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Counter</h1>
+
+    <div id="value">0</div>
+
+    <div class="buttons">
+        <button class="decrease">- DECREASE</button>
+        <button class="reset">↻ RESET</button>
+        <button class="increase">+ INCREASE</button>
+    </div>
+</div>
+
+<script>
+
+let count = 0;
+
+const value = document.getElementById("value");
+const decrease = document.querySelector(".decrease");
+const increase = document.querySelector(".increase");
+const reset = document.querySelector(".reset");
+
+decrease.addEventListener("click", function(){
+    count--;
+    value.textContent = count;
+});
+
+increase.addEventListener("click", function(){
+    count++;
+    value.textContent = count;
+});
+
+reset.addEventListener("click", function(){
+    count = 0;
+    value.textContent = count;
+});
+
+</script>
+
+</body>
+</html>
